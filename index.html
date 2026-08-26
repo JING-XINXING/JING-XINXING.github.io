@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>JINGXINXING · Bioinformatics × AI</title>
+    <meta
+      name="description"
+      content="JINGXINXING，上海生物信息学工程师。GitHub 个人简历：SmartInsightGlobal、LiteratureCat、BioJING 等 12 个 AI 项目。"
+    />
+    <meta name="author" content="JINGXINXING" />
+    <link rel="canonical" href="https://jing-xinxing.github.io/" />
+    <meta property="og:title" content="JINGXINXING · Bioinformatics × AI" />
+    <meta property="og:description" content="上海生物信息学工程师。把组学方法做成可运行的 AI 产品。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jing-xinxing.github.io/" />
+    <meta name="theme-color" content="#07131a" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/site.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "JINGXINXING",
+        "url": "https://jing-xinxing.github.io/",
+        "sameAs": ["https://github.com/JING-XINXING"],
+        "jobTitle": "Bioinformatics Engineer",
+        "address": { "@type": "PostalAddress", "addressLocality": "Shanghai", "addressCountry": "CN" },
+        "knowsAbout": ["Bioinformatics", "AI agents", "Multi-omics", "Scientific software"]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip" href="#main">跳到正文</a>
+
+    <header class="fasta-bar">
+      <div class="fasta-id">
+        <span class="gt">&gt;</span>JINGXINXING
+        <span data-zh=" | loc=Shanghai | Bioinformatics × AI" data-en=" | loc=Shanghai | Bioinformatics × AI"> | loc=Shanghai | Bioinformatics × AI</span>
+      </div>
+      <nav aria-label="primary">
+        <a href="#about" data-zh="关于" data-en="about">关于</a>
+        <a href="#projects" data-zh="项目" data-en="loci">项目</a>
+        <a href="#stack" data-zh="技术栈" data-en="stack">技术栈</a>
+        <a href="#contact" data-zh="联系" data-en="contact">联系</a>
+        <a href="https://github.com/JING-XINXING" target="_blank" rel="noopener noreferrer">github</a>
+      </nav>
+      <div class="bar-actions">
+        <button type="button" id="lang-toggle" aria-pressed="false">EN</button>
+        <button type="button" id="theme-toggle" aria-pressed="false">DAY</button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="identity">
+        <canvas id="chrom" class="chrom-canvas" aria-hidden="true"></canvas>
+        <div class="hero-inner">
+          <p class="eyebrow" data-zh="chr.work · 12 loci · 2016→now" data-en="chr.work · 12 loci · 2016→now">chr.work · 12 loci · 2016→now</p>
+          <h1 class="display-name">JINGXINXING</h1>
+          <p
+            class="lede"
+            data-zh="生物信息学工程师，做生物医学研究软件与 AI Agent。把检索、分析、预测、预警、创作写成能跑的系统。"
+            data-en="Bioinformatics engineer building research software and AI agents: search, analysis, forecast, warning, and creation as running systems."
+          >生物信息学工程师，做生物医学研究软件与 AI Agent。把检索、分析、预测、预警、创作写成能跑的系统。</p>
+          <div class="meta-row">
+            <span><strong>GitHub</strong> JING-XINXING</span>
+            <span><strong data-zh="仓库" data-en="repos">仓库</strong> 470+</span>
+            <span><strong data-zh="地点" data-en="loc">地点</strong> Shanghai</span>
+            <span><strong>since</strong> 2016</span>
+          </div>
+
+          <div class="browser" aria-label="genome browser of projects">
+            <div class="browser-head">
+              <span data-zh="IGV-style · 点击位点跳转" data-en="IGV-style · click a locus">IGV-style · 点击位点跳转</span>
+              <span>jx.01–jx.12</span>
+            </div>
+            <div class="track">
+              <div class="track-label">chr.work</div>
+              <div class="ideogram" id="ideogram"></div>
+            </div>
+            <div class="seq-ticker" id="seq-ticker" aria-hidden="true"></div>
+          </div>
+          <p class="legend">
+            <span><i class="intel"></i><span data-zh="情报与预警" data-en="intelligence">情报与预警</span></span>
+            <span><i class="research"></i><span data-zh="研究与知识" data-en="research">研究与知识</span></span>
+            <span><i class="markets"></i><span data-zh="市场与数据" data-en="markets">市场与数据</span></span>
+            <span><i class="tools"></i><span data-zh="创作与工具" data-en="tools">创作与工具</span></span>
+            <span><i class="society"></i><span data-zh="社交与游戏" data-en="society">社交与游戏</span></span>
+          </p>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-inner">
+          <p class="gff-head">##gff-version 3 &nbsp; sequence-region chr.work 1 12</p>
+          <h2 data-zh="关于" data-en="About">关于</h2>
+          <div class="about-grid">
+            <div>
+              <p
+                data-zh="我在上海做生物信息学工程：多组学分析、生物数据库整合、智能工作流。技术栈以 Python / R / TypeScript 为主，产品形态覆盖 FastAPI、React、Streamlit 与各类生信流水线。"
+                data-en="I work in Shanghai on bioinformatics engineering: multi-omics analysis, biological database integration, and intelligent workflows. Stack centers on Python, R, and TypeScript, shipping FastAPI, React, Streamlit, and analysis pipelines."
+              >我在上海做生物信息学工程：多组学分析、生物数据库整合、智能工作流。技术栈以 Python / R / TypeScript 为主，产品形态覆盖 FastAPI、React、Streamlit 与各类生信流水线。</p>
+              <p
+                data-zh="下面 12 个位点是近年独立构建的 AI 项目，从全球情报、科研文献、金融与房价，到灾害预警、去中心化社交和生信科普。它们共用同一套习惯：可运行、可测试、避开常见端口、桌面与手机都能用。"
+                data-en="The twelve loci below are original AI systems: global intelligence, scientific literature, markets and housing, disaster warning, decentralized matching, and bioinformatics education. Same habits throughout: runnable, testable, desktop and mobile."
+              >下面 12 个位点是近年独立构建的 AI 项目，从全球情报、科研文献、金融与房价，到灾害预警、去中心化社交和生信科普。它们共用同一套习惯：可运行、可测试、避开常见端口、桌面与手机都能用。</p>
+            </div>
+            <dl class="coord-box">
+              <dt>ID</dt>
+              <dd>JINGXINXING</dd>
+              <dt>organism</dt>
+              <dd data-zh="智人 · 工程师" data-en="H. sapiens · engineer">智人 · 工程师</dd>
+              <dt>dbxref</dt>
+              <dd>
+                <a href="https://github.com/JING-XINXING" target="_blank" rel="noopener noreferrer">GitHub:JING-XINXING</a>
+              </dd>
+              <dt>note</dt>
+              <dd>Love Bioinfo Working.</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-inner">
+          <p class="gff-head">chr.work &nbsp; JINGXINXING &nbsp; gene</p>
+          <h2 data-zh="项目位点" data-en="Project loci">项目位点</h2>
+          <div class="filters" role="toolbar" aria-label="filter by domain">
+            <button type="button" data-filter="all" aria-pressed="true" data-zh="全部" data-en="all">全部</button>
+            <button type="button" data-filter="intel" data-zh="情报与预警" data-en="intelligence">情报与预警</button>
+            <button type="button" data-filter="research" data-zh="研究与知识" data-en="research">研究与知识</button>
+            <button type="button" data-filter="markets" data-zh="市场与数据" data-en="markets">市场与数据</button>
+            <button type="button" data-filter="tools" data-zh="创作与工具" data-en="tools">创作与工具</button>
+            <button type="button" data-filter="society" data-zh="社交与游戏" data-en="society">社交与游戏</button>
+          </div>
+          <div class="gff-list" id="gff-list">
+            <!-- 静态卡片：无 JS 也可读；有 JS 时仍保留，不覆盖 -->
+            <article class="gff-card" id="proj-SIG" data-domain="intel">
+              <header><span class="gff-id">chr.intel:01 ★22</span><span class="gff-status">v1.5</span></header>
+              <h3><a href="https://github.com/JING-XINXING/SmartInsightGlobal" target="_blank" rel="noopener noreferrer">SmartInsightGlobal</a></h3>
+              <p class="product" data-zh="智察全球 · 情报与预警" data-en="Global intelligence analysis · Intelligence">智察全球 · 情报与预警</p>
+              <p data-zh="聚合 17+ 国际媒体 RSS，用国产多模态大模型做情感、实体、关系与趋势分析，输出全球资讯报告与热点地图。" data-en="Ingests 17+ international news feeds and runs domestic multimodal LLMs for sentiment, NER, relations, and trend reports with a global hotspot map.">聚合 17+ 国际媒体 RSS，用国产多模态大模型做情感、实体、关系与趋势分析，输出全球资讯报告与热点地图。</p>
+              <div class="attrs"><span>Python</span><span>FastAPI</span><span>Next.js</span><span>PostgreSQL</span><span>Celery</span></div>
+            </article>
+            <article class="gff-card" id="proj-LIT" data-domain="research">
+              <header><span class="gff-id">chr.research:02</span><span class="gff-status">v1.3</span></header>
+              <h3><a href="https://github.com/JING-XINXING/LiteratureCat" target="_blank" rel="noopener noreferrer">LiteratureCat</a></h3>
+              <p class="product" data-zh="文献猫 · 研究与知识" data-en="Literature search & analysis · Research">文献猫 · 研究与知识</p>
+              <p data-zh="面向生信研究者的跨平台文献工具：同时搜 arXiv / PubMed / Semantic Scholar / bioRxiv / medRxiv，并发下载、语义检索、批量分析与报告导出。" data-en="Cross-platform literature tool for bioinformatics: multi-database search, concurrent PDF download, semantic retrieval, batch analysis, and report export.">面向生信研究者的跨平台文献工具：同时搜 arXiv / PubMed / Semantic Scholar / bioRxiv / medRxiv，并发下载、语义检索、批量分析与报告导出。</p>
+              <div class="attrs"><span>Python</span><span>FAISS</span><span>WebSocket</span><span>PubMed</span></div>
+            </article>
+            <article class="gff-card" id="proj-SMA" data-domain="tools">
+              <header><span class="gff-id">chr.tools:03</span><span class="gff-status">active</span></header>
+              <h3><a href="https://github.com/JING-XINXING/starmedia-ai" target="_blank" rel="noopener noreferrer">starmedia-ai</a></h3>
+              <p class="product" data-zh="星媒 AI · 创作与工具" data-en="Creator studio · Tools">星媒 AI · 创作与工具</p>
+              <p data-zh="自媒体创作与发布助手：大模型生成文章 / 脚本 / 标题，支持 TTS 配音、素材管理与多平台发布。" data-en="Creator assistant that drafts posts, scripts, and titles with LLMs, plus TTS, asset management, and multi-platform publishing.">自媒体创作与发布助手：大模型生成文章 / 脚本 / 标题，支持 TTS 配音、素材管理与多平台发布。</p>
+              <div class="attrs"><span>TypeScript</span><span>Next.js</span><span>Prisma</span><span>TTS</span></div>
+            </article>
+            <article class="gff-card" id="proj-OQA" data-domain="tools">
+              <header><span class="gff-id">chr.tools:04</span><span class="gff-status">desktop</span></header>
+              <h3><a href="https://github.com/JING-XINXING/OneQMultiA" target="_blank" rel="noopener noreferrer">OneQMultiA</a></h3>
+              <p class="product" data-zh="一问多答 · 创作与工具" data-en="One question, many models · Tools">一问多答 · 创作与工具</p>
+              <p data-zh="把同一问题并发发到多个 AI 网页端，聚合回答并支持导出 / 分享。提供 macOS / Windows 安装包。" data-en="Fans one question out to multiple AI web clients in parallel, aggregates answers, and ships macOS / Windows installers.">把同一问题并发发到多个 AI 网页端，聚合回答并支持导出 / 分享。提供 macOS / Windows 安装包。</p>
+              <div class="attrs"><span>Python</span><span>FastAPI</span><span>Playwright</span><span>React</span></div>
+            </article>
+            <article class="gff-card" id="proj-FCP" data-domain="tools">
+              <header><span class="gff-id">chr.tools:05</span><span class="gff-status">stable</span></header>
+              <h3><a href="https://github.com/JING-XINXING/FilesComparison" target="_blank" rel="noopener noreferrer">FilesComparison</a></h3>
+              <p class="product" data-zh="文档对比 · 创作与工具" data-en="Multi-format diff · Tools">文档对比 · 创作与工具</p>
+              <p data-zh="Word / PDF / Markdown / TXT / TSV 版本对比：文本、表格、图片、公式分别出 diff，并给出总体相似度。" data-en="Diffs Word, PDF, Markdown, TXT, and TSV on text, tables, images, and formulas, then reports an overall similarity score.">Word / PDF / Markdown / TXT / TSV 版本对比：文本、表格、图片、公式分别出 diff，并给出总体相似度。</p>
+              <div class="attrs"><span>Python</span><span>FastAPI</span><span>React</span><span>PyMuPDF</span></div>
+            </article>
+            <article class="gff-card" id="proj-4DG" data-domain="society">
+              <header><span class="gff-id">chr.society:06</span><span class="gff-status">game</span></header>
+              <h3><a href="https://github.com/JING-XINXING/4-DigitNumberGame" target="_blank" rel="noopener noreferrer">4-DigitNumberGame</a></h3>
+              <p class="product" data-zh="密语四位 · 社交与游戏" data-en="1A2B duel · Society">密语四位 · 社交与游戏</p>
+              <p data-zh="双人同屏四位数字密语对战（1A2B）：回合倒计时、积分排行、侦探推理馆风格界面。" data-en="Two-player same-screen 1A2B number duel with turn timers, a scoreboard, and a detective-bureau interface.">双人同屏四位数字密语对战（1A2B）：回合倒计时、积分排行、侦探推理馆风格界面。</p>
+              <div class="attrs"><span>TypeScript</span><span>FastAPI</span><span>React</span><span>Vite</span></div>
+            </article>
+            <article class="gff-card" id="proj-GFS" data-domain="markets">
+              <header><span class="gff-id">chr.markets:07</span><span class="gff-status">platform</span></header>
+              <h3><a href="https://github.com/JING-XINXING/GFSMTDS" target="_blank" rel="noopener noreferrer">GFSMTDS</a></h3>
+              <p class="product" data-zh="全球证券数据 · 市场与数据" data-en="Market data system · Markets">全球证券数据 · 市场与数据</p>
+              <p data-zh="全球金融证券市场交易数据采集、存储、分析与可视化；可选接入大模型生成分析报告。" data-en="Collects, stores, analyzes, and visualizes securities market data, with optional LLM-written research notes.">全球金融证券市场交易数据采集、存储、分析与可视化；可选接入大模型生成分析报告。</p>
+              <div class="attrs"><span>Python</span><span>TimescaleDB</span><span>Celery</span><span>React</span></div>
+            </article>
+            <article class="gff-card" id="proj-LDS" data-domain="research">
+              <header><span class="gff-id">chr.research:08</span><span class="gff-status">v1</span></header>
+              <h3><a href="https://github.com/JING-XINXING/LDSMTASearching" target="_blank" rel="noopener noreferrer">LDSMTASearching</a></h3>
+              <p class="product" data-zh="六类资源检索 · 研究与知识" data-en="AI resource search · Research">六类资源检索 · 研究与知识</p>
+              <p data-zh="统一检索 LLMs / Docs / Skills / MCPs / Tools / Agents 六类开源 AI 资源，带过滤与统计可视化。" data-en="Unified search over LLMs, Docs, Skills, MCPs, Tools, and Agents, with filters and stats.">统一检索 LLMs / Docs / Skills / MCPs / Tools / Agents 六类开源 AI 资源，带过滤与统计可视化。</p>
+              <div class="attrs"><span>Julia</span><span>React</span><span>Vite</span><span>HTTP.jl</span></div>
+            </article>
+            <article class="gff-card" id="proj-HAL" data-domain="society">
+              <header><span class="gff-id">chr.society:09</span><span class="gff-status">mvp</span></header>
+              <h3><a href="https://github.com/JING-XINXING/HumanAllies" target="_blank" rel="noopener noreferrer">HumanAllies</a></h3>
+              <p class="product" data-zh="月老 · 社交与游戏" data-en="Decentralized matching · Society">月老 · 社交与游戏</p>
+              <p data-zh="去中心化灵魂匹配社交：GunDB P2P 完成身份、公开档案、匹配发现与公共聊天，私钥即身份。" data-en="Decentralized soul-matching social MVP on GunDB: identity, public profiles, discovery, and chat, with the private key as identity.">去中心化灵魂匹配社交：GunDB P2P 完成身份、公开档案、匹配发现与公共聊天，私钥即身份。</p>
+              <div class="attrs"><span>TypeScript</span><span>GunDB</span><span>React</span><span>SEA</span></div>
+            </article>
+            <article class="gff-card" id="proj-HPC" data-domain="markets">
+              <header><span class="gff-id">chr.markets:10</span><span class="gff-status">platform</span></header>
+              <h3><a href="https://github.com/JING-XINXING/HPCAPS" target="_blank" rel="noopener noreferrer">HPCAPS</a></h3>
+              <p class="product" data-zh="房价采集预测 · 市场与数据" data-en="Housing price system · Markets">房价采集预测 · 市场与数据</p>
+              <p data-zh="中国城市房价公开数据采集、ETL、特征工程与多模型预测，提供 API 与可视化仪表盘。" data-en="Collects Chinese city housing-price public data, runs ETL and multi-model forecasts, and serves an API plus dashboard.">中国城市房价公开数据采集、ETL、特征工程与多模型预测，提供 API 与可视化仪表盘。</p>
+              <div class="attrs"><span>Python</span><span>Vue 3</span><span>PostgreSQL</span><span>ECharts</span></div>
+            </article>
+            <article class="gff-card" id="proj-GND" data-domain="intel">
+              <header><span class="gff-id">chr.intel:11</span><span class="gff-status">design</span></header>
+              <h3><a href="https://github.com/JING-XINXING/GNDMEWSystem" target="_blank" rel="noopener noreferrer">GNDMEWSystem</a></h3>
+              <p class="product" data-zh="灾害监测预警 · 情报与预警" data-en="Disaster early warning · Intelligence">灾害监测预警 · 情报与预警</p>
+              <p data-zh="全球自然灾害监测与预警：整合 USGS / NOAA / JTWC / ESA 等多源数据的云原生 AI 平台（当前为架构与产品文档）。" data-en="Cloud-native, AI-augmented global disaster monitoring and early warning (architecture and product docs; USGS / NOAA / JTWC / ESA sources).">全球自然灾害监测与预警：整合 USGS / NOAA / JTWC / ESA 等多源数据的云原生 AI 平台（当前为架构与产品文档）。</p>
+              <div class="attrs"><span>Docs</span><span>Architecture</span><span>OpenAPI</span><span>Kubernetes</span></div>
+            </article>
+            <article class="gff-card" id="proj-BIO" data-domain="research">
+              <header><span class="gff-id">chr.research:12</span><span class="gff-status">site</span></header>
+              <h3><a href="https://github.com/JING-XINXING/BioJING" target="_blank" rel="noopener noreferrer">BioJING</a></h3>
+              <p class="product" data-zh="生信硬核科普 · 研究与知识" data-en="Bioinformatics essays · Research">生信硬核科普 · 研究与知识</p>
+              <p data-zh="生物信息学系统化教程网站：52 篇硬核科普、系列专题、评论、资源下载与管理后台。" data-en="Hardcore bioinformatics tutorial site: 52 essays, series, comments, downloads, and an admin console.">生物信息学系统化教程网站：52 篇硬核科普、系列专题、评论、资源下载与管理后台。</p>
+              <div class="attrs"><span>TypeScript</span><span>Next.js</span><span>Prisma</span><span>Mermaid</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="stack">
+        <div class="section-inner">
+          <p class="gff-head">feature &nbsp; CDS</p>
+          <h2 data-zh="技术栈" data-en="Stack">技术栈</h2>
+          <div class="stack-grid">
+            <div class="stack-col">
+              <h3 data-zh="语言" data-en="Languages">语言</h3>
+              <ul>
+                <li>Python 3.9+</li>
+                <li>TypeScript / JavaScript</li>
+                <li>R</li>
+                <li>Julia</li>
+              </ul>
+            </div>
+            <div class="stack-col">
+              <h3 data-zh="产品与数据" data-en="Products & data">产品与数据</h3>
+              <ul>
+                <li>FastAPI · Next.js · React · Vue</li>
+                <li>PostgreSQL · Redis · SQLite</li>
+                <li>Celery · Prisma · Playwright</li>
+              </ul>
+            </div>
+            <div class="stack-col">
+              <h3 data-zh="生信与 AI" data-en="Bioinfo & AI">生信与 AI</h3>
+              <ul>
+                <li>Biopython · pandas · scikit-learn</li>
+                <li>LLM agents · MCP · RAG</li>
+                <li>PubMed · Ensembl · UniProt</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-inner">
+          <p class="gff-head">##FASTA</p>
+          <h2 data-zh="联系" data-en="Contact">联系</h2>
+          <p
+            data-zh="公开协作走 GitHub。仓库与 issue 比邮箱更快。"
+            data-en="Public collaboration via GitHub. Issues are faster than email."
+          >公开协作走 GitHub。仓库与 issue 比邮箱更快。</p>
+          <p>
+            <a class="big" href="https://github.com/JING-XINXING" target="_blank" rel="noopener noreferrer">github.com/JING-XINXING</a>
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="section-inner">
+        <span>&gt;JINGXINXING end=chr.work:12</span>
+        <span>GitHub Pages · 2026</span>
+      </div>
+    </footer>
+
+    <script src="js/projects.js"></script>
+    <script src="js/site.js"></script>
+  </body>
+</html>

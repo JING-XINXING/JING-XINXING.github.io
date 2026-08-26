@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="JINGXINXING">
+  <!-- 四条电泳泳道：A/T/C/G，作为站点识别符 -->
+  <rect width="32" height="32" rx="6" fill="#061218"/>
+  <rect x="5" y="6" width="4" height="20" rx="1" fill="#6B93E8"/>
+  <rect x="11" y="10" width="4" height="16" rx="1" fill="#D9A441"/>
+  <rect x="17" y="8" width="4" height="18" rx="1" fill="#D46A86"/>
+  <rect x="23" y="12" width="4" height="14" rx="1" fill="#6FCB9A"/>
+</svg>
