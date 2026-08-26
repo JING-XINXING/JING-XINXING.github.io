@@ -1,8 +1,32 @@
-/* JINGXINXING 简历：夜间测序仪 / GFF 浏览器
- * 签名是 Sanger 四色峰图画布 + chr.work 位点带，不是通用深色仪表盘。
+/* JINGXINXING 简历：默认日光灯箱 / GFF 浏览器
+ * 签名仍是 Sanger 四色峰图 + chr.work 位点带。
+ * 亮色取电泳观察灯箱的冷白，避免奶油底或纯灰 SaaS 白。
  */
 
 :root {
+  --bg: #f3fafc;
+  --bg-2: #ffffff;
+  --ink: #142830;
+  --mute: #4e6874;
+  --line: rgba(18, 78, 96, 0.14);
+  --a: #3a6fdb;
+  --t: #c98910;
+  --c: #c4456e;
+  --g: #1a9a74;
+  --society: #7b5cc7;
+  --accent: #1a9a74;
+  --on-band: #0d1a20;
+  --card: #ffffff;
+  --shadow: 0 1px 0 rgba(20, 48, 58, 0.04), 0 10px 28px rgba(18, 90, 110, 0.07);
+  --glow: radial-gradient(900px 420px at 50% -8%, rgba(64, 180, 210, 0.16), transparent 62%);
+  --canvas-opacity: 0.28;
+  --font-display: "Cormorant Garamond", "Noto Serif SC", serif;
+  --font-sans: "IBM Plex Sans", "Noto Sans SC", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --max: 1080px;
+}
+
+html[data-theme="dark"] {
   --bg: #07131a;
   --bg-2: #0c1f28;
   --ink: #e7f1ec;
@@ -12,19 +36,13 @@
   --t: #e0a84a;
   --c: #d46a88;
   --g: #6bcb9a;
+  --society: #9b7edc;
   --accent: #6bcb9a;
-  --font-display: "Cormorant Garamond", "Noto Serif SC", serif;
-  --font-sans: "IBM Plex Sans", "Noto Sans SC", sans-serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
-  --max: 1080px;
-}
-
-html[data-theme="light"] {
-  --bg: #eef4f1;
-  --bg-2: #e1ebe6;
-  --ink: #102028;
-  --mute: #3d5660;
-  --line: rgba(16, 32, 40, 0.14);
+  --on-band: #07131a;
+  --card: #0c1f28;
+  --shadow: none;
+  --glow: none;
+  --canvas-opacity: 0.55;
 }
 
 *,
@@ -41,7 +59,7 @@ body {
   margin: 0;
   min-height: 100vh;
   color: var(--ink);
-  background: var(--bg);
+  background: var(--glow), var(--bg);
   font-family: var(--font-sans);
   font-size: 16.5px;
   line-height: 1.6;
@@ -68,7 +86,7 @@ a:hover {
   z-index: 50;
   padding: 8px 12px;
   background: var(--g);
-  color: #07131a;
+  color: var(--on-band);
   font-family: var(--font-mono);
   font-size: 12px;
 }
@@ -140,7 +158,7 @@ a:hover {
   width: 100%;
   height: 100%;
   z-index: 0;
-  opacity: 0.55;
+  opacity: var(--canvas-opacity);
   pointer-events: none;
 }
 
@@ -244,7 +262,7 @@ a:hover {
 .locus[data-domain="research"] { background: var(--t); }
 .locus[data-domain="markets"] { background: var(--c); }
 .locus[data-domain="tools"] { background: var(--g); }
-.locus[data-domain="society"] { background: #9b7edc; }
+.locus[data-domain="society"] { background: var(--society); }
 
 .locus.is-active {
   filter: brightness(1.12);
@@ -254,7 +272,7 @@ a:hover {
 .locus-id {
   display: block;
   padding: 12px 4px;
-  color: #07131a;
+  color: var(--on-band);
   font-family: var(--font-mono);
   font-size: 10px;
   font-weight: 500;
@@ -273,7 +291,7 @@ a:hover {
 .seq-ticker span {
   flex: 0 0 14px;
   text-align: center;
-  color: #07131a;
+  color: var(--on-band);
 }
 
 .seq-ticker span[data-b="A"] { background: var(--a); }
@@ -303,7 +321,7 @@ a:hover {
 .legend .research { background: var(--t); }
 .legend .markets { background: var(--c); }
 .legend .tools { background: var(--g); }
-.legend .society { background: #9b7edc; }
+.legend .society { background: var(--society); }
 
 /* 区块 */
 .section {
@@ -376,7 +394,7 @@ a:hover {
 
 .filters button[aria-pressed="true"] {
   background: var(--g);
-  color: #07131a;
+  color: var(--on-band);
   border-color: var(--g);
 }
 
@@ -394,9 +412,8 @@ a:hover {
 .gff-card {
   padding: 16px 16px 14px;
   border: 1px solid var(--line);
-  background:
-    linear-gradient(90deg, var(--bg-2), var(--bg-2)) padding-box,
-    var(--bg);
+  background: var(--card);
+  box-shadow: var(--shadow);
 }
 
 .gff-card[hidden] {

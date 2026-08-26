@@ -18,7 +18,7 @@
 
   const state = {
     lang: readStore("jx-lang", "zh"),
-    theme: readStore("jx-theme", "dark"),
+    theme: readStore("jx-theme-v2", "light"),
     filter: "all",
   };
 
@@ -194,6 +194,10 @@
       btn.setAttribute("aria-pressed", state.theme === "light" ? "true" : "false");
       btn.textContent = state.theme === "light" ? "NIGHT" : "DAY";
     }
+    const themeMeta = document.querySelector('meta[name="theme-color"]');
+    if (themeMeta) {
+      themeMeta.setAttribute("content", state.theme === "light" ? "#f3fafc" : "#07131a");
+    }
   }
 
   function applyFilter() {
@@ -245,7 +249,7 @@
     document.getElementById("theme-toggle")?.addEventListener("click", function () {
       state.theme = state.theme === "dark" ? "light" : "dark";
       try {
-        localStorage.setItem("jx-theme", state.theme);
+        localStorage.setItem("jx-theme-v2", state.theme);
       } catch (err) {
         /* 隐私模式忽略 */
       }

@@ -25,6 +25,14 @@ PROJECTS = [
 
 
 class ResumePageTests(unittest.TestCase):
+    def test_default_theme_is_light(self) -> None:
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        css = (ROOT / "css" / "site.css").read_text(encoding="utf-8")
+        js = (ROOT / "js" / "site.js").read_text(encoding="utf-8")
+        self.assertIn('data-theme="light"', html)
+        self.assertIn("--bg: #f3fafc", css)
+        self.assertIn('readStore("jx-theme-v2", "light")', js)
+
     def test_page_language_and_identity(self) -> None:
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('lang="zh-CN"', html)
