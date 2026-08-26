@@ -1,6 +1,6 @@
 # JINGXINXING · Bioinformatics × AI
 
-上海生物信息学工程师的 GitHub 个人简历页。把 12 个原创 AI 项目画成基因组浏览器上的位点（`chr.work:01–12`）。
+JINGXINXING生物信息学工程师的 GitHub 个人简历页。把 12 个原创 AI 项目画成基因组浏览器上的位点（`chr.work:01–12`）。
 
 **在线**：https://jing-xinxing.github.io/  
 **仓库**：https://github.com/JING-XINXING/JING-XINXING.github.io  
