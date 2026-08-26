@@ -1,0 +1,4 @@
+# GitHub Pages：静态站，不启用主题
+exclude:
+  - test
+  - start.sh
