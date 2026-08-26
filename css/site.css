@@ -309,6 +309,7 @@ a:hover {
 .section {
   padding: 56px 20px;
   border-top: 1px solid var(--line);
+  scroll-margin-top: 64px;
 }
 
 .section-inner {
@@ -382,6 +383,12 @@ a:hover {
 .gff-list {
   display: grid;
   gap: 10px;
+}
+
+@media (min-width: 900px) {
+  .gff-list {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 .gff-card {
