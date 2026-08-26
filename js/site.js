@@ -265,9 +265,10 @@
     const ticker = document.getElementById("seq-ticker");
     if (ticker) fillTicker(ticker);
     const track = document.getElementById("ideogram");
-    if (track) renderTrack(track);
+    // 轨道由数据绘制；项目卡片已写在 HTML 中，避免无 JS 时空白
+    if (track && !track.querySelector(".locus")) renderTrack(track);
     const list = document.getElementById("gff-list");
-    if (list) renderCards(list);
+    if (list && !list.querySelector(".gff-card")) renderCards(list);
     bindUi();
     applyTheme();
     applyLang();

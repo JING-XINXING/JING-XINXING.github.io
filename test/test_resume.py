@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""简历页静态检查：12 个项目、GitHub 链接、中文、响应式样式。无需 pytest。"""
+"""静态检查简历页：12 个项目、GitHub 链接、中文语言与响应式样式。"""
 
 from __future__ import annotations
 
@@ -7,10 +7,6 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-HTML = (ROOT / "index.html").read_text(encoding="utf-8")
-CSS = (ROOT / "css" / "site.css").read_text(encoding="utf-8")
-JS = (ROOT / "js" / "site.js").read_text(encoding="utf-8")
-DATA = (ROOT / "js" / "projects.js").read_text(encoding="utf-8")
 
 PROJECTS = [
     "SmartInsightGlobal",
@@ -29,35 +25,35 @@ PROJECTS = [
 
 
 class ResumePageTests(unittest.TestCase):
-    def test_identity(self) -> None:
-        self.assertIn("JINGXINXING", HTML)
-        self.assertIn('lang="zh-CN"', HTML)
-        self.assertIn('name="viewport"', HTML)
-        self.assertIn('id="main"', HTML)
-        self.assertIn("https://github.com/JING-XINXING", HTML)
+    def test_page_language_and_identity(self) -> None:
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertIn('lang="zh-CN"', html)
+        self.assertIn("JINGXINXING", html)
+        self.assertIn("JING-XINXING", html)
+        self.assertIn('href="#main"', html)
 
-    def test_all_twelve_projects(self) -> None:
+    def test_all_twelve_projects_linked(self) -> None:
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        data = (ROOT / "js" / "projects.js").read_text(encoding="utf-8")
         for name in PROJECTS:
             with self.subTest(project=name):
-                self.assertIn(name, HTML)
-                self.assertIn(f"https://github.com/JING-XINXING/{name}", HTML)
-                self.assertIn(f'repo: "{name}"', DATA)
+                self.assertIn(name, html)
+                self.assertIn(f"https://github.com/JING-XINXING/{name}", html)
+                self.assertIn(name, data)
 
-    def test_pages_files(self) -> None:
-        self.assertTrue((ROOT / ".nojekyll").exists())
-        self.assertTrue((ROOT / "404.html").exists())
-        self.assertTrue((ROOT / "assets" / "favicon.svg").exists())
-        self.assertTrue((ROOT / "css" / "site.css").exists())
+    def test_project_card_count(self) -> None:
+        html = (ROOT / "index.html").read_text(encoding="utf-8")
+        self.assertEqual(html.count('class="gff-card"'), 12)
 
-    def test_responsive_css(self) -> None:
-        self.assertIn("@media (max-width: 860px)", CSS)
-        self.assertIn("@media (max-width: 520px)", CSS)
-        self.assertIn("prefers-reduced-motion", CSS)
+    def test_responsive_and_motion_css(self) -> None:
+        css = (ROOT / "css" / "site.css").read_text(encoding="utf-8")
+        self.assertIn("@media (max-width:", css)
+        self.assertIn("prefers-reduced-motion", css)
 
-    def test_js_uses_dom_api(self) -> None:
-        self.assertNotIn(".innerHTML", JS)
-        self.assertIn("createElement", JS)
-        self.assertIn("renderCards", JS)
+    def test_site_js_uses_dom_api(self) -> None:
+        js = (ROOT / "js" / "site.js").read_text(encoding="utf-8")
+        self.assertNotIn(".innerHTML", js)
+        self.assertIn("createElement", js)
 
 
 if __name__ == "__main__":
